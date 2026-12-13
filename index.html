@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subash M | Senior Data Engineer</title>
+<meta name="description" content="Explore Subash M’s work building reusable Azure data pipelines, migrating 20+ production workflows and modelling enterprise data with Databricks and Delta Lake.">
+<meta property="og:title" content="Subash M | Senior Data Engineer">
+<meta property="og:description" content="Azure data engineering projects, technical skills and certifications.">
+<meta property="og:image" content="https://subash-suj.github.io/portfolio/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Subash M, Senior Data Engineer. Azure, Databricks, Microsoft Fabric and Snowflake.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#060b15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23060b15'/%3E%3Cpath d='M5 14L20 6 35 14 20 22Z M5 21L20 29 35 21M5 28L20 36 35 28' stroke='%235acaff' fill='none' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#060b15;--edge:#202c40;--text:#f5f8ff;--muted:#adbace;--blue:#66beff;--panel:#0b1322;--font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body,h1,h2,h3,p,ul,figure{margin:0}
+body{background:var(--bg);color:var(--text);font:1rem/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{font:inherit;background:transparent;border:none;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid #77dbff;outline-offset:5px}
+svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.wrap{width:min(1184px,87%);margin:auto}
+.flex,.brand,.btn,.label,nav,.actions,.stat,.statIcon,.sectionHead,.closer,.badge,footer .wrap{display:flex;align-items:center}
+header{position:sticky;z-index:5;top:0;background:rgba(6,11,21,.93);backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+header .wrap,footer .wrap,.sectionHead{justify-content:space-between}
+header .wrap{height:78px}
+.brand{font-size:1.28rem;font-weight:680;letter-spacing:-.045em;gap:11px}
+.brand svg{width:33px;height:36px;stroke:none}
+nav{gap:clamp(1.3rem,3vw,3rem);height:100%}
+nav a{font-size:.955rem;font-weight:500;color:var(--muted);position:relative;transition:color .2s}
+nav a.active,nav a:hover,footer a:hover,.verify:hover{color:#7bcaff}
+nav a.active:after{content:"";position:absolute;left:15%;right:15%;height:2px;background:#51b9ff;bottom:-9px;border-radius:9px}
+.btn{display:inline-flex;gap:10px;justify-content:center;font-weight:590;line-height:1.2;min-height:50px;border:1px solid #364259;border-radius:9px;padding:0 23px;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#162235;border-color:#697d96;transform:translateY(-2px)}
+.btn.primary{background:#3084ff;background:linear-gradient(120deg,#2778fa,#2865ee);border-color:#388aff;box-shadow:0 5px 25px #1160ee2b;color:white}
+.btn.primary:hover{background:#3886ff}
+.network,.small{font-size:.925rem;min-height:41px;padding:0 17px;gap:9px}
+.network svg{width:18px;height:18px}
+.menu{display:none}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 55% 80% at 82% 53%,#0a2045 0,transparent 78%)}
+#wave{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.intro{padding:clamp(78px,7.6vw,125px) 0 clamp(85px,8.2vw,140px);position:relative}
+.label{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.135em;font-size:.84rem;color:#79c7ff;gap:9px;font-weight:500}
+.label svg{width:17px;height:17px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.045em}
+h1{font-size:clamp(5.15rem,7.75vw,7.6rem);letter-spacing:-.043em;margin:19px 0 9px;font-weight:720;line-height:1.02}
+h1 span{color:#46adff}
+.role{font-size:clamp(2rem,3.17vw,3.3rem);font-weight:590;line-height:1.17;letter-spacing:-.032em;background:linear-gradient(105deg,#61a9ff 5%,#6ae4ff);background-clip:text;-webkit-background-clip:text;color:transparent;width:fit-content}
+.lead{font-size:clamp(1.1rem,1.36vw,1.27rem);color:#bdc9da;line-height:1.62;max-width:min(29em,49%);margin:23px 0 31px;letter-spacing:-.01em}
+.actions{gap:14px;flex-wrap:wrap}
+.stats{border-block:1px solid var(--edge);background:linear-gradient(95deg,#0a1221,#0d1627,#091221)}
+.stats .wrap{display:grid;grid-template-columns:1fr 1.08fr 1fr;padding-block:36px}
+.stat{gap:clamp(12px,1.4vw,24px)}
+.stat+.stat{border-left:1px solid #263248;padding-left:clamp(28px,4vw,80px)}
+.statIcon,.badge{width:52px;height:52px;border-radius:14px;justify-content:center;color:#69b6ff;background:#112645;border:1px solid #1d3a62}
+.statIcon svg{width:27px;height:27px}
+.stat:nth-child(2) .statIcon{background:#0c2936;border-color:#164355;color:#4dd7eb}
+.stat:nth-child(3) .statIcon{background:#1b2040;border-color:#302e57;color:#a398ff}
+.stat strong{display:block;font-size:clamp(2rem,2.65vw,2.65rem);font-weight:640;line-height:1.15;letter-spacing:-.04em}
+.stat p{font-size:.95rem;color:var(--muted);line-height:1.4;margin-top:5px}
+.block{padding:88px 0 6px}
+h2{font-size:clamp(2.1rem,3.25vw,3rem);font-weight:640}
+.sectionHead{margin-bottom:32px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{border-radius:18px;overflow:hidden;background:var(--panel);border:1px solid var(--edge);position:relative;transition:border-color .25s,transform .25s}
+.card:hover,.card:focus-within{border-color:#466795;transform:translateY(-3px)}
+.art{height:clamp(180px,17vw,245px);display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#133971,transparent 75%),#09172d}
+.art svg{height:100%;width:100%;stroke:none}
+.card:nth-child(2) .art{background:radial-gradient(ellipse at 50% 80%,#30295b,transparent 73%),#121632}
+.copy{padding:30px;display:flex;flex-direction:column;align-items:flex-start}
+h3{font-size:clamp(1.38rem,2vw,1.8rem);font-weight:620;letter-spacing:-.034em;line-height:1.24}
+.copy p,.detail p,.career p,.skill p,.cert p,.contact p{color:var(--muted);margin-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0}
+.pills span{background:#141f32;padding:4px 11px;border-radius:6px;font-size:.86rem;color:#c5d5ea}
+.more,.verify{color:var(--blue);font-weight:560;display:inline-flex;align-items:center;gap:9px}
+.more:after{content:"";position:absolute;inset:0}
+.more svg,.verify svg{width:17px;height:17px}
+.skillGrid{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.skill{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:29px 0;border-top:1px solid var(--edge)}
+.skill svg{color:var(--blue);width:28px;height:28px}
+.skill h3,.cert h3,.career h3{font-size:1.27rem;letter-spacing:-.022em}
+.skill p,.career p,.cert p{margin-top:6px}
+.columns{display:grid;grid-template-columns:1.1fr 1fr;gap:8%}
+.cert,.career{padding:22px 0;border-top:1px solid var(--edge)}
+.cert{display:flex;gap:16px;align-items:center}
+.badge{width:43px;height:43px;flex:none;background:#0e1a2c;border-color:#203450;border-radius:11px}
+.badge svg{width:23px;height:23px}
+.cert p{font-size:.94rem;margin-top:2px}
+.verify{font-size:.92rem;margin-left:auto}
+.career strong{font-size:.93rem;color:var(--blue);font-weight:500;display:block;margin-bottom:6px}
+.contact{border-top:1px solid var(--edge);margin-top:74px;padding:74px 0;justify-content:space-between;gap:27px;background:radial-gradient(ellipse 68% 180% at 93% 100%,#0d2752,transparent)}
+.contact .wrap{justify-content:space-between;gap:27px}
+footer{border-top:1px solid var(--edge);font-size:.94rem;color:var(--muted);padding:24px 0}
+dialog{color:var(--text);padding:0;background:var(--panel);border:1px solid #2a3e5e;width:min(700px,93%);max-height:88dvh;border-radius:20px;overscroll-behavior:contain}
+dialog::backdrop{background:#010613cf;backdrop-filter:blur(7px)}
+body:has(dialog[open]){overflow:hidden}
+.bar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:13px 28px;background:var(--panel);border-bottom:1px solid var(--edge);gap:12px}
+.closer{width:39px;height:39px;border-radius:50%;background:#192438;justify-content:center;margin-left:auto}
+.closer:hover{background:#2a3d59}
+.detail{padding:30px 34px 37px}
+.detail h2{font-size:2.05rem}
+.detail h3{font-size:1.23rem;margin:25px 0 7px;color:#eaf3ff}
+.detail p{margin-top:7px}
+.detail a{color:var(--blue)}
+.detail ul{color:#c4d0df;padding-left:1.25em}
+.detail li{margin:.45em 0}
+.detail .pills{margin-bottom:0}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+.wrap{width:90%}.stat+.stat{padding-left:24px}.statIcon{display:none}.stat p{font-size:.9rem}
+.lead{max-width:51%}.columns{gap:4%}.badge{display:none}.copy{padding:23px}.skillGrid{column-gap:30px}
+}
+@media(max-width:760px){
+header .wrap{height:66px}.wrap{width:89%}.brand{font-size:1.1rem;gap:8px}.brand svg{width:28px}
+.menu{display:grid;place-items:center;width:36px;height:42px;margin-left:13px}.menu svg{width:26px;height:26px}
+.network{margin-left:auto;padding:0 12px;font-size:.875rem;min-height:36px}
+nav{display:none;position:absolute;top:100%;height:auto;width:100%;left:0;flex-direction:column;align-items:flex-start;background:#0b1424;border-bottom:1px solid var(--edge);padding:14px 5.5% 22px;gap:0}
+nav.show{display:flex}nav a{padding:11px 0;width:100%}nav a.active:after{display:none}
+.intro{padding:60px 0 clamp(185px,47vw,265px)}
+h1{font-size:clamp(3.75rem,14.8vw,5.25rem);margin:15px 0 10px}
+.role{font-size:clamp(1.62rem,6.4vw,2.25rem)}
+.lead{max-width:29em;font-size:1.055rem;margin:18px 0 24px;line-height:1.55}
+.actions{gap:10px}.actions .btn{font-size:.92rem;padding:0 15px;min-height:46px;gap:8px}
+.stats .wrap{padding-block:24px;grid-template-columns:1fr 1fr 1fr;width:95%}.stat{text-align:center;justify-content:center;padding:0 6px}.stat+.stat{padding-left:6px}
+.stat strong{font-size:clamp(1.37rem,5.6vw,2rem)}.stat p{font-size:.82rem;max-width:137px}
+.block{padding-top:56px}.cards,.columns,.skillGrid{grid-template-columns:1fr;gap:0}.cards{gap:22px}.columns{gap:44px}.sectionHead{margin-bottom:23px}
+.badge{display:flex}.skill{padding:23px 0;gap:7px}.contact .wrap{align-items:flex-start;flex-direction:column}.contact{padding:45px 0;margin-top:40px}
+.detail{padding:24px}.bar{padding:12px 19px}.bar .label{font-size:.75rem}.bar .small{font-size:.86rem;padding:0 11px}.detail h2{font-size:1.8rem}
+}
+@media(max-width:380px){.actions .btn{padding-inline:11px;font-size:.875rem}.badge{display:none}.actions .btn svg{display:none}.btn.network{font-size:0;gap:0}.lead{font-size:1rem}.stat p{font-size:.775rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{
+@page{margin:15mm}
+html,body,body:has(dialog[open]){overflow:visible;background:white;color:black;color-scheme:light}
+body>*:not(dialog[open]),.bar,dialog::backdrop{display:none!important}
+dialog[open]{position:static;display:block;overflow:visible;width:auto;max-height:none;border:0;color:#101b30;background:white;margin:0}
+.detail{padding:0;font-size:10.7pt;line-height:1.4}.detail h3{color:#154080;font-size:13pt;margin-top:15px;border-bottom:1px solid #bbc8db;padding-bottom:4px}
+.detail p,.detail ul,.detail a{color:#172439}.detail a{text-decoration:underline}.detail h2{font-size:24pt}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<linearGradient id="blue" x2=".9" y2=".5"><stop stop-color="#3683ff"/><stop offset="1" stop-color="#6fe4ff"/></linearGradient>
+<symbol id="mark" viewBox="0 0 36 36"><path fill="url(#blue)" d="M18 1 36 10 18 19 0 10Z"/><path fill="#429dff" d="m0 17 5-2.5L18 21l13-6.5 5 2.5-18 9z"/><path fill="#2769ed" d="m0 24 5-2.5L18 28l13-6.5 5 2.5-18 9z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.3 8.3v10.5h3.3V9.3Zm1.65-5.2a1.9 1.9 0 1 0 .01 3.8 1.9 1.9 0 0 0-.01-3.8ZM10 9.3v10.5h3.2v-5.3q0-2.7 2-2.7 1.8 0 1.8 2.7v5.3h3.25V14q0-5-3.9-5a3.6 3.6 0 0 0-3.25 1.8V9.3Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z M13 2v7h7M8 13h8m-8 4h6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="route" viewBox="0 0 24 24"><rect x="2" y="3" width="6" height="6" rx="1.5"/><rect x="16" y="15" width="6" height="6" rx="1.5"/><path d="M8 6h8a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h8"/></symbol>
+<symbol id="timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 12 3-4m3-2 2-2"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20v-8h5v8m0 0V7h5v13m0 0V3h5v17M2 20h20"/></symbol>
+<symbol id="medal" viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="m8 15-1 7 5-3 5 3-1-7M9.5 9l1.7 1.8 3.3-3.5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</defs></svg>
+<header><div class="wrap flex">
+<a href="#about" class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>Subash M</a>
+<nav id="nav" aria-label="Portfolio"><a href="#about" class="active">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a></nav>
+<a class="btn network" href="https://www.linkedin.com/in/subash-m-315ba021b/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#in"/></svg>LinkedIn</a>
+<button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+</div></header>
+<main>
+<section class="hero" id="about">
+<canvas id="wave" aria-hidden="true"></canvas>
+<div class="wrap intro">
+<div class="label"><svg aria-hidden="true"><use href="#pin"/></svg> Chennai, India</div>
+<h1>Subash M<span>.</span></h1>
+<p class="role">Senior Data Engineer</p>
+<p class="lead">I build reusable data pipelines and warehouses on Azure. At Aspire Systems, I turn data from APIs, files and databases into tables that analysts can trust.</p>
+<div class="actions"><a class="btn primary" href="#projects"><svg aria-hidden="true"><use href="#grid"/></svg>View projects</a><button class="btn" data-open="resume"><svg aria-hidden="true"><use href="#doc"/></svg>View résumé</button></div>
+</div></section>
+<section class="stats" aria-label="Project highlights"><div class="wrap">
+<div class="stat"><span class="statIcon"><svg aria-hidden="true"><use href="#route"/></svg></span><div><strong>20+</strong><p>Production pipelines migrated</p></div></div>
+<div class="stat"><span class="statIcon"><svg aria-hidden="true"><use href="#timer"/></svg></span><div><strong>40–50%</strong><p>Less development effort</p></div></div>
+<div class="stat"><span class="statIcon"><svg aria-hidden="true"><use href="#code"/></svg></span><div><strong>60%</strong><p>Fewer code changes</p></div></div>
+</div></section>
+<section id="projects" class="wrap block">
+<div class="sectionHead"><h2>Selected projects</h2></div>
+<div class="cards">
+<article class="card"><figure class="art" aria-hidden="true"></figure><div class="copy">
+<h3>Enterprise data warehouse</h3>
+<p>I brought room bookings, chatbot conversations and HR records into a shared warehouse using configuration-driven pipelines.</p>
+<div class="pills"><span>Azure Synapse</span><span>Databricks</span><span>Delta Lake</span></div>
+<button class="more" data-open="warehouse" aria-label="Read case study on the enterprise data warehouse">Read case study <svg aria-hidden="true"><use href="#plus"/></svg></button></div></article>
+<article class="card"><figure class="art" aria-hidden="true"></figure><div class="copy">
+<h3>SSIS to Azure migration</h3>
+<p>I led the migration of more than 20 production pipelines from SSIS to Azure Data Factory and Databricks as data volumes grew.</p>
+<div class="pills"><span>Azure Data Factory</span><span>PySpark</span><span>Delta Lake</span></div>
+<button class="more" data-open="migration" aria-label="Read case study on the SSIS migration">Read case study <svg aria-hidden="true"><use href="#plus"/></svg></button></div></article>
+</div></section>
+<section id="skills" class="wrap block">
+<div class="sectionHead"><h2>Technical skills</h2></div><div class="skillGrid">
+<div class="skill"><svg aria-hidden="true"><use href="#route"/></svg><div><h3>Ingestion & orchestration</h3><p>I use Azure Data Factory and Synapse Pipelines to ingest SFTP files, Excel workbooks, Cosmos DB records and REST APIs secured with OAuth 2.0.</p></div></div>
+<div class="skill"><svg aria-hidden="true"><use href="#code"/></svg><div><h3>Data transformation</h3><p>I write SQL, Python and PySpark in Azure Databricks to flatten nested JSON, clean source records and merge updates into Delta Lake.</p></div></div>
+<div class="skill"><svg aria-hidden="true"><use href="#db"/></svg><div><h3>Warehousing & modelling</h3><p>I design facts, dimensions and aggregates for reporting. I use Type 1 updates for corrections and Type 2 history when changes need to be tracked.</p></div></div>
+<div class="skill"><svg aria-hidden="true"><use href="#bars"/></svg><div><h3>Analytics & operations</h3><p>I work with Microsoft Fabric, Snowflake and Power BI. I also write test cases, support user acceptance testing and troubleshoot production jobs using logs and alerts.</p></div></div>
+</div></section>
+<section id="credentials" class="wrap block columns"><div>
+<div class="sectionHead"><h2>Certifications</h2></div>
+<div class="cert"><span class="badge"><svg aria-hidden="true"><use href="#medal"/></svg></span><div><h3>Data Engineer Associate</h3><p>Databricks</p></div><a class="verify" target="_blank" rel="noopener" aria-label="Verify Databricks certification" href="https://credentials.databricks.com/6c09a23c-f69f-466e-99ba-34248620ec17">Verify</a></div>
+<div class="cert"><span class="badge"><svg aria-hidden="true"><use href="#medal"/></svg></span><div><h3>SnowPro Core</h3><p>Snowflake</p></div><a class="verify" target="_blank" rel="noopener" aria-label="Verify Snowflake certification" href="https://www.credential.net/016d9552-bb5a-4a2c-8874-6cd2f03b3ee7">Verify</a></div>
+<div class="cert"><span class="badge"><svg aria-hidden="true"><use href="#medal"/></svg></span><div><h3>Fabric Data Engineer Associate</h3><p>Microsoft · DP-700</p></div></div>
+<div class="cert"><span class="badge"><svg aria-hidden="true"><use href="#medal"/></svg></span><div><h3>Azure Fundamentals</h3><p>Microsoft · AZ-900</p></div></div>
+</div><div><div class="sectionHead"><h2>My background</h2></div>
+<div class="career"><strong>Jul 2025 – Present</strong><h3>Senior Data Engineer</h3><p>Aspire Systems · Chennai</p></div>
+<div class="career"><strong>Nov 2024 – Jul 2025</strong><h3>Data Engineer</h3><p>Aspire Systems</p></div>
+<div class="career"><strong>2019 – 2023</strong><h3>B.E. Mechanical Engineering</h3><p>Government College of Technology, Coimbatore</p></div>
+</div></section>
+<section class="contact"><div class="wrap flex"><div><h2>Let’s connect</h2><p>I’m interested in data architecture and distributed processing.</p></div>
+<a class="btn primary" href="https://www.linkedin.com/in/subash-m-315ba021b/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#in"/></svg>Connect on LinkedIn</a></div></section>
+</main>
+<footer><div class="wrap"><span>© Subash M</span><a href="#about">Back to top</a></div></footer>
+<dialog aria-labelledby="dialogTitle">
+<div class="bar"><span class="label" id="type"></span><button class="btn small" id="print">Print / Save PDF</button><button class="closer" aria-label="Close"><svg aria-hidden="true"><use href="#x"/></svg></button></div>
+<div class="detail"></div></dialog>
+<template id="warehouse"><h2 id="dialogTitle">Enterprise data warehouse</h2>
+<p>Every new source came with its own file format, field names and update rules. We needed a way to bring sources into the warehouse without rebuilding the pipeline each time.</p>
+<h3>How it worked</h3>
+<p>Synapse Pipelines read configuration files from Azure Data Lake Storage Gen2. Each configuration identified the source, the selected columns and how to handle updates. The pipeline landed each batch by source and passed parameters to Databricks notebooks.</p>
+<h3>What I built</h3><ul>
+<li>Combined SFTP and Excel data to model meeting room bookings and available resources.</li>
+<li>Flattened nested chatbot records from Cosmos DB into facts, dimensions and summary tables.</li>
+<li>Connected to SAP SuccessFactors using OAuth 2.0 to load employee and time data.</li>
+<li>Replaced the previous logging workflow with a final status email that included error details when a run failed.</li></ul>
+<h3>What changed</h3><p>On this project, we estimated that reusing pipelines cut development effort by 40–50% and reduced the code changes needed for new use cases by about 60%.</p>
+<p>I also wrote design documents and field mappings, prepared test cases and supported users through acceptance testing and production releases.</p></template>
+<template id="migration"><h2 id="dialogTitle">SSIS to Azure migration</h2>
+<p>As data volumes grew, the team needed a new way to run existing production workloads. I led the migration of more than 20 SSIS pipelines to Azure.</p>
+<h3>Moving the workflow</h3><p>I used Azure Data Factory to orchestrate data movement and run Databricks notebooks. The notebooks handled transformation logic in PySpark and SQL, and wrote the results to Delta Lake for downstream analytics with Azure Synapse.</p>
+<h3>Keeping the pieces separate</h3><p>Moving orchestration and transformations into separate tools gave each task a clear home. A scheduling change belonged in Data Factory, while a change to a business rule belonged in the notebook.</p>
+<h3>Delivery</h3><p>My work covered mapping source fields to targets, testing the transformations and debugging production issues. </p></template>
+<template id="resume"><h2 id="dialogTitle">Subash M</h2>
+<p><b>Senior Data Engineer</b> · Chennai, India · <a href="https://www.linkedin.com/in/subash-m-315ba021b/" target="_blank" rel="noopener">linkedin.com/in/subash-m-315ba021b</a></p>
+<p>I build reusable Azure pipelines and dimensional models for business reporting. I work across source mapping, transformation, testing, deployment and production support.</p>
+<h3>Experience at Aspire Systems</h3>
+<p><b>Senior Data Engineer</b> · July 2025 – Present<br><b>Data Engineer</b> · November 2024 – July 2025</p>
+<h3>Selected work</h3><ul>
+<li>Built configuration-driven pipelines with Synapse and Databricks. Our team estimated 40–50% less development effort and about 60% fewer code changes for new use cases.</li>
+<li>Integrated booking files, nested Cosmos DB records and SAP SuccessFactors APIs into Delta Lake facts, dimensions and aggregates.</li>
+<li>Added automated run summaries and failure details to production alerts.</li>
+<li>Led a separate migration of 20+ production pipelines from SSIS to Azure Data Factory and Databricks.</li></ul>
+<h3>Technical skills</h3><p>SQL, Python, PySpark, Databricks, Data Factory, Synapse Analytics, ADLS Gen2, Delta Lake, Microsoft Fabric, Snowflake, Power BI, Azure DevOps</p>
+<h3>Certifications</h3><p>Databricks Certified Data Engineer Associate · Snowflake SnowPro Core · Microsoft Fabric Data Engineer Associate (DP-700) · Microsoft Azure Fundamentals (AZ-900)</p>
+<h3>Education</h3><p>B.E. Mechanical Engineering · Government College of Technology, Coimbatore · 2019–2023</p></template>
+<script>
+const $=q=>document.querySelector(q), all=q=>document.querySelectorAll(q);
+const dlg=$('dialog'),menu=$('.menu');
+function toggleMenu(on){
+ $('#nav').classList.toggle('show',on);
+ menu.setAttribute('aria-expanded',String(on));
+ menu.querySelector('use').setAttribute('href',on?'#x':'#menu');
+}
+menu.onclick=()=>toggleMenu(menu.getAttribute('aria-expanded')==='false');
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggleMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)});
+const links=[...all('nav a')];
+function update(){
+ let current=links.filter(a=>$(a.hash).getBoundingClientRect().top<135).pop()||links[0];
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)current=links.at(-1);
+ links.forEach(a=>{a.classList.toggle('active',a===current);if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+addEventListener('scroll',update,{passive:true});update();
+all('[data-open]').forEach(button=>button.onclick=()=>{
+ const name=button.dataset.open;
+ $('.detail').replaceChildren($('#'+name).content.cloneNode(true));
+ $('#type').textContent=name==='resume'?'Résumé':'Case study';
+ $('#print').hidden=name!=='resume';
+ dlg.showModal();dlg.scrollTop=0;$('.closer').focus({preventScroll:true});
+});
+$('.closer').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientY<r.top||e.clientX>r.right||e.clientY>r.bottom)dlg.close()}};
+$('#print').onclick=()=>window.print();
+
+// Draw a layered field of sample points across the hero.
+function drawWave(){
+ const el=$('#wave'),ctx=el.getContext('2d'),w=el.clientWidth,h=el.clientHeight;
+ const d=Math.min(window.devicePixelRatio||1,2),mobile=w<=760;
+ el.width=w*d;el.height=h*d;ctx.scale(d,d);
+ const W=mobile?w*1.22:w*.645,H=mobile?Math.min(316,w*.62):Math.min(h,680),x0=w-W,y0=mobile?h-H:(h-H)/2;
+ const {sin,cos,exp,PI}=Math;
+ let seed=985327;
+ const rnd=()=>((seed=(Math.imul(1664525,seed)+1013904223)>>>0)/4294967296);
+ ctx.translate(x0,y0);
+ ctx.globalCompositeOperation='lighter';
+ const grad=ctx.createLinearGradient(0,0,W,0);
+ [[0,'#357dff00'],[.18,'#366dff50'],[.37,'#2560f9'],[.53,'#288aff'],[.71,'#42d9ff'],[.87,'#278bff'],[1,'#5254ff']].forEach(s=>grad.addColorStop(...s));
+ ctx.fillStyle=grad;ctx.strokeStyle=grad;
+ let scale=Math.min(1.3,W/840);
+ for(let n=0;n<2500;n++){
+  let x=rnd()*W,y=rnd()*H,r=(.35+rnd()**5*1.9)*scale;
+  ctx.globalAlpha=rnd()*.56*sin(PI*y/H);ctx.fillRect(x,y,r,r)
+ }
+ function point(t,v,k){
+  const p=t*7.65-2.95;
+  if(k===0)return .507+.19*sin(p+v*1.48)+.155*cos(4.1*t+v*2.35)+.053*sin(14*t-v*2.3)+v*.11;
+  if(k===1)return .55+.195*sin(t*7.3-2.29-v*1.55)+.078*sin(t*12.1+.9+v*1.8)+v*.155;
+  return .46+.168*sin(t*9-1.92+v*1.61)+.08*cos(t*6.4-1.5+v)+v*.167;
+ }
+ for(let k=2;k>=0;k--){
+  const lines=k===0?63:38;
+  for(let j=0;j<lines;j++){
+   let v=j/(lines-1)*2-1;
+   const power=(k===0?1:k===1?.6:.33)*(.56+.44*cos(v*2));
+   const dy=(rnd()-.5)*.005;
+   ctx.beginPath();
+   for(let n=0;n<=190;n++){
+    let t=n/190,y=H*(point(t,v,k)+dy);
+    if(!n)ctx.moveTo(0,y);else ctx.lineTo(t*W,y)
+   }
+   ctx.lineWidth=scale*(j%9===0?1.4:.67);ctx.globalAlpha=power*(j%9===0?.45:.145);ctx.stroke();
+   for(let x=rnd()*5;x<W;x+=5.2*scale){
+    const t=x/W,y=H*(point(t,v,k)+dy),r=(.55+rnd()*.82)*scale;
+    ctx.globalAlpha=power*(.32+rnd()*.65);ctx.beginPath();ctx.arc(x,y,r,0,2*PI);ctx.fill();
+    if(rnd()<.52){
+     let yy=y+(rnd()-.5)*H*(.08+.23*rnd()),rad=(rnd()**4*1.9+.38)*scale;
+     ctx.globalAlpha=power*rnd()*.85;ctx.fillRect(x,yy,rad,rad);
+    }
+    if(rnd()<.006){
+     for(const [size,alpha] of [[8,.033],[4,.095],[1.55,1]]){
+      ctx.globalAlpha=power*alpha;ctx.beginPath();ctx.arc(x,y,r*size,0,2*PI);ctx.fill()
+     }
+    }
+   }
+  }
+ }
+}
+let frame;new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(drawWave)}).observe($('.hero'));
+
+// Isometric illustrations for each case study.
+all('.art').forEach((art,n)=>{
+ const a=n?'#afa0ff':'#54d6ff',b=n?'#6043e6':'#1262ef',c=n?'#efbdff':'#c0f5ff';
+ let svg='<svg viewBox="0 0 560 232" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="tile'+n+'" x2="1" y2=".4"><stop stop-color="'+b+'"/><stop offset="1" stop-color="'+a+'"/></linearGradient></defs>';
+ for(let x=-600;x<1100;x+=44)svg+='<path d="M'+x+' 0l464 232m-464 0 464-232" stroke="'+a+'" stroke-opacity=".095"/>';
+ function tile(x,y,s,f){
+  return '<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M-94 0v14l94 47 94-47V0" fill="'+b+'" stroke="'+a+'" stroke-width="1.3"/><path d="M0 45v16l94-47V0" fill="#041132" opacity=".48"/><path d="M-94 0 0-47 94 0 0 47Z" fill="'+(f?'url(#tile'+n+')':'#142e65')+'" stroke="'+a+'" stroke-width="1.7"/><path d="m-87 1 87 43 87-43" stroke="'+c+'" stroke-opacity=".8"/></g>';
+ }
+ for(let dir of [-1,1]){
+  svg+='<g transform="translate(280 110) scale('+dir+' 1)">';
+  for(let j=0;j<3;j++){
+   let y=9+j*13;
+   svg+='<path d="M40 '+y+' l55 -27.5h59l130 -65M40 '+(y+26)+'l95 47.5h60l90 45" fill="none" stroke="'+a+'" opacity=".56" stroke-width="1.3"/><circle cx="154" cy="'+(y-27.5)+'" r="3" fill="'+c+'"/><circle cx="135" cy="'+(y+73.5)+'" r="2.2" fill="'+a+'"/>';
+  }svg+='</g>';
+ }
+ if(!n){
+  svg+=tile(280,154,1,false)+tile(280,119,1,false)+tile(280,84,1,true);
+  svg+='<g stroke="white" stroke-width="3" fill="none" transform="translate(280 83) scale(1 .8)"><ellipse cy="-15" rx="26" ry="10"/><path d="M-26-15v30a26 10 0 0 0 52 0v-30M-26 0a26 10 0 0 0 52 0"/></g>';
+ }else{
+  svg+=tile(202,139,.8,false)+tile(358,93,.8,false);
+  for(let j=0;j<3;j++)svg+=tile(202,126-j*12,.54,true);
+  for(let j=0;j<5;j++)svg+=tile(358,80-j*10,.54,true);
+  svg+='<path d="M238 82q38-55 90-16" fill="none" stroke="'+c+'" stroke-width="3" stroke-dasharray="2 9"/>';
+ }
+ art.innerHTML=svg+'</svg>';
+});
+</script>
+</body>
+</html>
